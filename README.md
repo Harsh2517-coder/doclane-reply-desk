@@ -17,6 +17,7 @@ You need Python 3.10 or newer and [Ollama](https://ollama.com/download), a free 
    ```bash
    python3 -m pip install -r requirements.txt
    ```
+   If pip says `externally-managed-environment`, run `python3 -m venv .venv && source .venv/bin/activate` first, then try again. On Windows, type `python` instead of `python3`.
 3. Start the page, then open http://127.0.0.1:5001 in a browser:
    ```bash
    python3 app.py
@@ -89,7 +90,7 @@ flowchart TD
 ## My three biggest decisions
 
 1. **The AI reads, but it never decides.** Llama 3 only labels a message. Plain Python rules decide what happens, and only a person's own YES releases, moves or books a visit. If the AI is wrong, the patient is asked a question they can say NO to.
-2. **Llama 3 on the laptop instead of a list of phrases.** On 60 new messages that I wrote myself, a phrase list understood 3 and Llama 3 understood 56. It is free and works offline. The cost is a 4.7 GB download.
+2. **Llama 3 on the laptop instead of a list of phrases.** On 60 new messages written for this test, a phrase list understood 3 and Llama 3 understood 56. It is free and works offline. The cost is a 4.7 GB download.
 3. **When it is unclear, nothing changes and a person reads it.** In the data pack this is 108 messages in four weeks, or 0.75 per clinic per day.
 
 ## What could hurt a patient or DocLane, and which test catches it
