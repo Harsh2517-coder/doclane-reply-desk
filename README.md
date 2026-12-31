@@ -85,7 +85,7 @@ flowchart TD
 | `app.py`, `templates/page.html` | The web page |
 | `replay.py` | Runs the whole data pack through the system |
 | `test/` | All the tests: `test_bot.py` (replies), `test_offers.py` (offers), `test_page.py` (the page) and `test_reader.py` (Llama 3). `conftest.py` lets them find the main files |
-| `docs/` | My slides and my one-page plan from day 1 |
+| `docs/` | My one-page plan from day 1 |
 
 ## My three biggest decisions
 
